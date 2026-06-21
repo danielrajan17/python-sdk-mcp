@@ -16,3 +16,7 @@ Provide configurable timeout and rate limiting protections for MCP tools.
 - Tools exceeding timeout fail gracefully.
 - Excess requests are rejected gracefully.
 - Existing tool logic remains unchanged.
+
+## Alignment Notes
+
+This document aligns MCP tool protection requirements with implementation goals.git status

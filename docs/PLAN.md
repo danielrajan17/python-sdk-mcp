@@ -19,3 +19,9 @@
 - Timeout success/failure tests.
 - Rate limit success/failure tests.
 - Combined mode tests.
+
+## MCP Tool Protection
+
+- Timeout middleware support
+- Rate limiting middleware support
+- Combined protection support
